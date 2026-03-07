@@ -39,8 +39,6 @@ public class AccountsServiceImpl implements IAccountsService {
         if (customerOptional.isPresent()) {
             throw new CustomerAlreadyExistsException("Customer with mobile number " + customerDto.getMobileNumber() + " already exists.");
         }
-        customer.setCreatedAt(LocalDateTime.now());
-        customer.setCreatedBy("Admin_Clerk");
         Customer savedCustomer = customerRepository.save(customer);
         accountsRepository.save(createNewAccount(savedCustomer));
     }
@@ -100,8 +98,6 @@ public class AccountsServiceImpl implements IAccountsService {
         newAccount.setAccountType(AccountsConstants.SAVINGS);
         newAccount.setBranchAddress(AccountsConstants.ADDRESS);
 
-        newAccount.setCreatedAt(LocalDateTime.now());
-        newAccount.setCreatedBy("Admin_Clerk");
         return newAccount;
     }
 
