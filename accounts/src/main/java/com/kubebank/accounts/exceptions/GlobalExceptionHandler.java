@@ -2,7 +2,6 @@ package com.kubebank.accounts.exceptions;
 
 import com.kubebank.accounts.dto.ErrorResponseDto;
 import jakarta.validation.ConstraintViolationException;
-import org.jspecify.annotations.Nullable;
 import org.springframework.http.HttpHeaders;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.HttpStatusCode;
