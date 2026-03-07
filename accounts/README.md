@@ -32,5 +32,10 @@ To access the H2 database console, you can run the application and navigate to `
 - **Username**: `sa`
 - **Password**: (leave blank)
 
+### Open API Documentation
+The service provides OpenAPI documentation for its RESTful APIs. You can access the API documentation at `http://localhost:8080/swagger-ui/index.html` after running the application. 
+- Go to https://springdoc.org/ and copy-paste open-api dependencies to your pom.xml file
+- As of now only springboot 3.x.x is supported by springdoc-openapi.
+
 ### PostgreSQL Database
 For production environments, it is recommended to use a PostgreSQL database.
