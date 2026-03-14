@@ -55,6 +55,7 @@ public interface IAccountsController {
     )
     @ApiResponses(value = {
             @ApiResponse(responseCode = "200", description = "Account updated successfully"),
+            @ApiResponse(responseCode = "417", description = "Expectation failed"),
             @ApiResponse(responseCode = "500", description = "Internal server error",
                     content = @Content(
                             schema =@Schema(implementation = ErrorResponseDto.class)
@@ -71,6 +72,7 @@ public interface IAccountsController {
     )
     @ApiResponses(value = {
             @ApiResponse(responseCode = "200", description = "Account deleted successfully"),
+            @ApiResponse(responseCode = "417", description = "Expectation failed"),
             @ApiResponse(responseCode = "500", description = "Internal server error",
                     content = @Content(
                             schema =@Schema(implementation = ErrorResponseDto.class)
